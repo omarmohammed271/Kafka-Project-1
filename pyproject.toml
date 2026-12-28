@@ -1,0 +1,20 @@
+[project]
+name = "orderflow"
+version = "1.0.0"
+description = "Orders API → Kafka ×3 → Postgres, built the senior way"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["config", "pipeline", "sources", "tools"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
